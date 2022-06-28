@@ -29,7 +29,7 @@ table.create(colums);
 ```
 
 ## ColumValue ___(Explanation)___
-To put it simply, a "CloumValue" is just a key and value.
+To put it simply, a "CloumValue" is just a key and value. The Key can't be changed after create this, but the value can be.
 
 ## Update ___(Explanation)___
 
