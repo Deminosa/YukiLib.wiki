@@ -1,5 +1,4 @@
-# MySQL
-## Example
+# Example
 ```java
 Table table = new Table("user");
 Colum colums = new Colum();
@@ -17,7 +16,7 @@ table.setFirstColum(uuid);
 table.updateColum(new Update(new Search("UUID", player.getUniqueId().toString()), pos));
 ```
 
-## Table
+# Table
 MySQL has simplified. The connection can be set in the config. The table parameter is basically the complete table. Say By creating the class "Table" you have created a whole table. To add rows to the "Table" you need to use the "Colum" class. After you create a variable for it, you can create rows with your variable. Then you create the table. For example:
 
 ```java
@@ -29,9 +28,9 @@ columns.create("pos", ColumType.VARCHAR_16);
 table.create(colums);
 ```
 
-### ColumValue
+## ColumValue
 
-### Update
+## Update
 
-### Search
+## Search
 
