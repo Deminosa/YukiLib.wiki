@@ -28,9 +28,13 @@ columns.create("pos", ColumType.VARCHAR_16);
 table.create(colums);
 ```
 
-## ColumValue
+## ColumValue ___(Explanation)___
+To put it simply, a "CloumValue" is just a key and value.
 
-## Update
+## Update ___(Explanation)___
 
-## Search
+## Search ___(Explanation)___
 
+## Get a Value
+
+## 
